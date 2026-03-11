@@ -1,0 +1,41 @@
+h1 {
+            text-align-last: center;display: block;
+            background-color: blanchedalmond;
+        }   
+        
+h3 {
+            text-align-last: center;display: block;
+            background-color: blanchedalmond;
+        }
+        
+h2 { 
+            text-align-last: center;display: block;
+            background-color: blanchedalmond
+}
+
+p {
+    background-color: blanchedalmond;
+}
+
+
+.ingredients {
+    
+    text-align-last: left;display: block;
+}
+
+table {
+    border: 1px solid;
+    background-color: beige;
+    padding: 10px;
+}
+td {
+    border: solid
+        
+}
+th {
+    border: solid;
+}
+
+body {
+    background-color: blanchedalmond;
+    
